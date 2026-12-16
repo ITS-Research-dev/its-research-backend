@@ -28,10 +28,11 @@ async function bootstrap() {
   );
 
   // CORS - sebaiknya whitelist origin spesifik, bukan "*", terutama kalau credentials dipakai
-  const corsOrigin = configService.get<string>('CORS_ORIGIN', '*');
+  const corsOrigin = configService.get<string>('CORS_ORIGIN', 'http://localhost:3001');
   app.enableCors({
     origin: corsOrigin === '*' ? '*' : corsOrigin.split(','),
-    methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE'],
+    methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+    allowedHeaders: ['Content-Type', 'Authorization', 'ngrok-skip-browser-warning'],
     credentials: true,
   });
 
