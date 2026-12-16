@@ -1,0 +1,521 @@
+[
+  {
+    "title": "PMM 3A",
+    "students": [
+      {
+        "nim": "2510734",
+        "fullName": "ADAM NAUFAL ARFANDI"
+      },
+      {
+        "nim": "2501183",
+        "fullName": "ADINDA NUR RAHMANIA"
+      },
+      {
+        "nim": "2508113",
+        "fullName": "ADRIAN DAVIHANI AKBAR"
+      },
+      {
+        "nim": "2508090",
+        "fullName": "ADRIEL RAMADHAN"
+      },
+      {
+        "nim": "2507534",
+        "fullName": "AHMAD RIZAL FATIH"
+      },
+      {
+        "nim": "2510228",
+        "fullName": "ALIFIA NOVIANTY"
+      },
+      {
+        "nim": "2502498",
+        "fullName": "APRILIA NURHANIFA"
+      },
+      {
+        "nim": "2502697",
+        "fullName": "APRILLIA DELAVANI"
+      },
+      {
+        "nim": "2506437",
+        "fullName": "AULIA KENDRA KUSWANDA"
+      },
+      {
+        "nim": "2509710",
+        "fullName": "AZKIA JASMINE"
+      },
+      {
+        "nim": "2506491",
+        "fullName": "CHANDANI NUR SOENJAYA"
+      },
+      {
+        "nim": "2503193",
+        "fullName": "CICA NURLAILA"
+      },
+      {
+        "nim": "2502911",
+        "fullName": "DAFFA ATHAYA PRATAMA HADIANA"
+      },
+      {
+        "nim": "2510652",
+        "fullName": "DARIN SHOFA MAYYASAH"
+      },
+      {
+        "nim": "2510585",
+        "fullName": "DIKRIL RAHMAT AKBAR"
+      },
+      {
+        "nim": "2502766",
+        "fullName": "FABBYAN ALZAKKI JOENA PUTRA"
+      },
+      {
+        "nim": "2510573",
+        "fullName": "FAISAL RIZKY RAMADANDI"
+      },
+      {
+        "nim": "2510484",
+        "fullName": "FANNIA SEPTIA SALSABILA"
+      },
+      {
+        "nim": "2502990",
+        "fullName": "FAUZAN FAHMI NUR ILMI SIDIQ"
+      },
+      {
+        "nim": "2500448",
+        "fullName": "FITRIYAH SALSABILA"
+      },
+      {
+        "nim": "2509637",
+        "fullName": "HARISH AWWAAB AQIMUDDIEN"
+      },
+      {
+        "nim": "2510275",
+        "fullName": "IKBAL NABIL ABDILAH"
+      },
+      {
+        "nim": "2502484",
+        "fullName": "JASMINE RINJANI SUTRISNO"
+      },
+      {
+        "nim": "2507431",
+        "fullName": "JAVIER MOCHAMAD DEVALIO"
+      },
+      {
+        "nim": "2502522",
+        "fullName": "KHARLIN ARFAH WIDYA KARMANA P"
+      },
+      {
+        "nim": "2503101",
+        "fullName": "KHUMAIRA MADANI"
+      },
+      {
+        "nim": "2507676",
+        "fullName": "LISNA YOLANDA"
+      },
+      {
+        "nim": "2507902",
+        "fullName": "M. RIZQI SYAHRIZAL"
+      },
+      {
+        "nim": "2510460",
+        "fullName": "MOHAMMAD ZACKY"
+      },
+      {
+        "nim": "2510793",
+        "fullName": "MUHAMAD ILHAM ASSIDIK"
+      },
+      {
+        "nim": "2507802",
+        "fullName": "MUHAMMAD AZZAM HABIBILLAH"
+      },
+      {
+        "nim": "2502859",
+        "fullName": "MUHAMMAD FADHIL NURSOFA"
+      },
+      {
+        "nim": "2503061",
+        "fullName": "NASYWA NAILA NIZAMUDDIN"
+      },
+      {
+        "nim": "2509788",
+        "fullName": "NESHYA FEBRYANA ARIFIN"
+      },
+      {
+        "nim": "2510378",
+        "fullName": "ORYZA SASTRAWIJAYA"
+      },
+      {
+        "nim": "2502812",
+        "fullName": "RAFID GUFARAN"
+      },
+      {
+        "nim": "2507622",
+        "fullName": "RAFLI DEPRILIALDI"
+      },
+      {
+        "nim": "2503245",
+        "fullName": "RAKA FADILLAH MAULANA"
+      },
+      {
+        "nim": "2502512",
+        "fullName": "RAMZI AR RASYIID ZAHWA"
+      },
+      {
+        "nim": "2508859",
+        "fullName": "RASYADAH PUTRI HIDAYAT"
+      },
+      {
+        "nim": "2502553",
+        "fullName": "RIZKY ANANDA"
+      },
+      {
+        "nim": "2502920",
+        "fullName": "RIZKY MEGANTARA BADRUDIN"
+      },
+      {
+        "nim": "2507768",
+        "fullName": "RIZKY WALDAN BAGASTAMA"
+      },
+      {
+        "nim": "2507875",
+        "fullName": "RIZQI NUGROHO"
+      },
+      {
+        "nim": "2502905",
+        "fullName": "SYAHLA NABILA ISTIGHFARINA"
+      },
+      {
+        "nim": "2510045",
+        "fullName": "ZAHRA HAIFA"
+      },
+      {
+        "nim": "2508112",
+        "fullName": "ZALFA NAURA HANIF"
+      },
+      {
+        "nim": "2504256",
+        "fullName": "ZASKIA NABILLA"
+      }
+    ]
+  },
+  {
+    "title": "PMM 3B",
+    "students": [
+      {
+        "nim": "2505959",
+        "fullName": "AFIFA SYAHIRA PUTRI RUHIANA"
+      },
+      {
+        "nim": "2511696",
+        "fullName": "AGNA LUKY CHANIA"
+      },
+      {
+        "nim": "2504074",
+        "fullName": "AGVAR RIZQAN PRIAJATINA"
+      },
+      {
+        "nim": "2510994",
+        "fullName": "AJRIEL LUTHFI HAEDY"
+      },
+      {
+        "nim": "2502443",
+        "fullName": "ALIFANADHI EGHA"
+      },
+      {
+        "nim": "2508552",
+        "fullName": "ALWAH FARIZ ASKAR"
+      },
+      {
+        "nim": "2511004",
+        "fullName": "ALYA KARINA"
+      },
+      {
+        "nim": "2500857",
+        "fullName": "ANNEU AZAHRA ISTIQOMAH"
+      },
+      {
+        "nim": "2501442",
+        "fullName": "ARYAWIGUNA ARIF RIZKYA AKBAR"
+      },
+      {
+        "nim": "2506701",
+        "fullName": "AULIYA ISTIANTI SYAFIRA"
+      },
+      {
+        "nim": "2511090",
+        "fullName": "DESVITA PAMUNGKAS"
+      },
+      {
+        "nim": "2505980",
+        "fullName": "DHAFIN LAYRA AZKA FAUZAN SUNANDAR"
+      },
+      {
+        "nim": "2502368",
+        "fullName": "DIFA NADINE RAMADHANI"
+      },
+      {
+        "nim": "2506973",
+        "fullName": "DZULHAQ ABU HAITAM"
+      },
+      {
+        "nim": "2511091",
+        "fullName": "EGA MUHAMAD GAHRAL"
+      },
+      {
+        "nim": "2501978",
+        "fullName": "FACHRI GIANFA AZFAR"
+      },
+      {
+        "nim": "2506611",
+        "fullName": "FAHMI ARJULA DIAN PUTRA"
+      },
+      {
+        "nim": "2508359",
+        "fullName": "FARREL DANA RACHMAT PRAKOSO"
+      },
+      {
+        "nim": "2511350",
+        "fullName": "FAUZAN ALI MUZHAFFAR"
+      },
+      {
+        "nim": "2507390",
+        "fullName": "FIRLI MURSALATI URFA"
+      },
+      {
+        "nim": "2507055",
+        "fullName": "GHANIAR FARIED JANUAR"
+      },
+      {
+        "nim": "2508507",
+        "fullName": "IBNATY SALSABILA LIRABBIHA"
+      },
+      {
+        "nim": "2511118",
+        "fullName": "JAHRA FAUZIYAH"
+      },
+      {
+        "nim": "2508351",
+        "fullName": "JALALUDDIN RUMMY ALIFYA ZUHDI"
+      },
+      {
+        "nim": "2505985",
+        "fullName": "JEANNY ISMI SRI LESTARI"
+      },
+      {
+        "nim": "2501878",
+        "fullName": "JHUAN VALENT ADYTIA"
+      },
+      {
+        "nim": "2501779",
+        "fullName": "KEISYA APRILIA PUTRI"
+      },
+      {
+        "nim": "2507058",
+        "fullName": "KHAYRA NAJMA TSAQIEB"
+      },
+      {
+        "nim": "2509620",
+        "fullName": "LABIB AQIL ALAMSYAH"
+      },
+      {
+        "nim": "2510524",
+        "fullName": "LEXA AZRIL SYABANA"
+      },
+      {
+        "nim": "2511198",
+        "fullName": "MAULANA SURAHMAN"
+      },
+      {
+        "nim": "2506943",
+        "fullName": "MEILANIE AGUS PUTRI"
+      },
+      {
+        "nim": "2505919",
+        "fullName": "MIKKO BUANA ZAKI"
+      },
+      {
+        "nim": "2505958",
+        "fullName": "MOCH SHARYAN DWI PANCA"
+      },
+      {
+        "nim": "2505984",
+        "fullName": "MOCHAMMAD FATHIR ALLAYDRUS SHALEH"
+      },
+      {
+        "nim": "2505876",
+        "fullName": "MOH. FIRMANSYAH"
+      },
+      {
+        "nim": "2505206",
+        "fullName": "MUHAMMAD GHULAM ZAKIA"
+      },
+      {
+        "nim": "2507331",
+        "fullName": "NAJLA SANA AFIYAH"
+      },
+      {
+        "nim": "2502106",
+        "fullName": "NAUFAL ILHAM FAUZAN"
+      },
+      {
+        "nim": "2505983",
+        "fullName": "PUTRI AZZAHRA FADILAH"
+      },
+      {
+        "nim": "2502031",
+        "fullName": "PUTRI NADYA MEISYA"
+      },
+      {
+        "nim": "2505925",
+        "fullName": "REVINA ALLILATUL BARIZA"
+      },
+      {
+        "nim": "2503741",
+        "fullName": "RISMA RAMADHANI"
+      },
+      {
+        "nim": "2508581",
+        "fullName": "ROSALINDA MARGARETHA DJAJA"
+      },
+      {
+        "nim": "2510945",
+        "fullName": "SAEFUL ROHMAN"
+      },
+      {
+        "nim": "2506590",
+        "fullName": "SALMA SHOFIY SAFFANAH"
+      },
+      {
+        "nim": "2511337",
+        "fullName": "SALWA AMALIA"
+      },
+      {
+        "nim": "2521819",
+        "fullName": "SARDOR HUJAKALONOV"
+      }
+    ]
+  },
+  {
+    "title": "PMM 3C",
+    "students": [
+      {
+        "nim": "2501418",
+        "fullName": "ABDULLAH HASAN ATH THAARIQ"
+      },
+      {
+        "nim": "2505150",
+        "fullName": "ARSY IMANI SINATHRYA"
+      },
+      {
+        "nim": "2505088",
+        "fullName": "AZKIA NURUL FAUZI"
+      },
+      {
+        "nim": "2509467",
+        "fullName": "CALISTA ADINDA NOVA"
+      },
+      {
+        "nim": "2509434",
+        "fullName": "DAFFARIZKY TIRTA WARDANA"
+      },
+      {
+        "nim": "2508121",
+        "fullName": "FAHMY DINAR ELBADRY"
+      },
+      {
+        "nim": "2508905",
+        "fullName": "FAKHRI"
+      },
+      {
+        "nim": "2500835",
+        "fullName": "FARID ARYAJATI"
+      },
+      {
+        "nim": "2500063",
+        "fullName": "FATIMA MARNISI"
+      },
+      {
+        "nim": "2509016",
+        "fullName": "HAIDAR MUZHAFFAR HAKIM"
+      },
+      {
+        "nim": "2509708",
+        "fullName": "IQBAL NUR FAZRI"
+      },
+      {
+        "nim": "2509486",
+        "fullName": "JUHDI NASHRI"
+      },
+      {
+        "nim": "2508785",
+        "fullName": "M. CIVITA ROSARI IMANUEL"
+      },
+      {
+        "nim": "2500257",
+        "fullName": "MUHAMMAD ANDIKA IRPAN MAULANA"
+      },
+      {
+        "nim": "2504349",
+        "fullName": "MUHAMMAD DAFFA ARIAPATYA DJUANDA"
+      },
+      {
+        "nim": "2509106",
+        "fullName": "MUHAMMAD FAATHIR AL FATH ANBIYAA"
+      },
+      {
+        "nim": "2509448",
+        "fullName": "MUHAMMAD FACHRY AKBAR"
+      },
+      {
+        "nim": "2500973",
+        "fullName": "NAILA AZZAHRA ISA"
+      },
+      {
+        "nim": "2508957",
+        "fullName": "NAJWA JAUZA RIHAADATUL AISY"
+      },
+      {
+        "nim": "2504846",
+        "fullName": "NAYLA HASNA HANIAH"
+      },
+      {
+        "nim": "2508308",
+        "fullName": "NAYLA PUTRI RAHMAWATI"
+      },
+      {
+        "nim": "2500603",
+        "fullName": "NUR ALIFAH RAMADHAN"
+      },
+      {
+        "nim": "2509397",
+        "fullName": "RAFI AHMAD SHAFA FAUZAN"
+      },
+      {
+        "nim": "2508959",
+        "fullName": "RATU ALIFA"
+      },
+      {
+        "nim": "2505011",
+        "fullName": "RAYA AULIYA KALIANDRA"
+      },
+      {
+        "nim": "2510041",
+        "fullName": "RIDWAN FADHILLAH"
+      },
+      {
+        "nim": "2509017",
+        "fullName": "RIFDAH NABILAH PERTIWI"
+      },
+      {
+        "nim": "2508834",
+        "fullName": "SATRIO PUTRA RAMADHAN"
+      },
+      {
+        "nim": "2503294",
+        "fullName": "SISKA TIARA"
+      },
+      {
+        "nim": "2508832",
+        "fullName": "ZAKY AHMAD FARISI"
+      }
+    ]
+  }
+]

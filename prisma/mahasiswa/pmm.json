@@ -1,0 +1,167 @@
+[
+  {
+    "topic": "Input and Output",
+    "description": "input() membaca teks dari pengguna dan print() menampilkannya. Teks dapat digabung dengan + atau f-string.",
+    "content": "# Input and Output\n\n`input()` membaca teks dari pengguna dan `print()` menampilkannya. Teks dapat digabung dengan `+` atau f-string.",
+    "test": {
+      "title": "Print Your Name",
+      "question": "Ask the user to enter their name, then print: Hello, <name>!",
+      "expOutput": "Input = Agus\nOutput = Hello, Agus!",
+      "hints": [
+        "MULAI\nBACA nama\nTAMPILKAN 'Hello, ' + nama + '!'\nSELESAI",
+        "```python\nname = ____(\"Enter your name: \")\nprint(\"Hello,\", name + \"!\")\n```",
+        "```python\nname = input(\"Enter your name: \")\nprint(\"Hello,\", name + \"!\")\n```"
+      ]
+    }
+  },
+  {
+    "topic": "Arithmetic Operations",
+    "description": "Operator + - * / dipakai untuk berhitung. Hasil input() berupa string, sehingga perlu diubah dengan int() atau float().",
+    "content": "# Arithmetic Operations\n\nOperator `+ - * /` dipakai untuk berhitung. Hasil `input()` berupa string, sehingga perlu diubah dengan `int()` atau `float()`.",
+    "test": {
+      "title": "Sum of Two Numbers",
+      "question": "Ask the user to enter two integers. Print their sum.",
+      "expOutput": "a = 3\nb = 5\nresult = 8",
+      "hints": [
+        "MULAI\nBACA a, b\nhasil ← a + b\nTAMPILKAN hasil\nSELESAI",
+        "```python\na = ____(input(\"Enter first number: \"))\nb = int(input(\"Enter second number: \"))\nresult = a + b\nprint(\"Result =\", result)\n```",
+        "```python\na = int(input(\"Enter first number: \"))\nb = int(input(\"Enter second number: \"))\nresult = a + b\nprint(\"Result =\", result)\n```"
+      ]
+    }
+  },
+  {
+    "topic": "Conditional Branching",
+    "description": "if, elif, dan else menjalankan blok yang berbeda sesuai kondisi. Kondisi diperiksa berurutan dan setiap blok wajib diindentasi.",
+    "content": "# Conditional Branching\n\n`if`, `elif`, dan `else` menjalankan blok yang berbeda sesuai kondisi. Kondisi diperiksa berurutan dan setiap blok wajib diindentasi.",
+    "test": {
+      "title": "Grade Classifier",
+      "question": "Ask the user to enter a score (0-100). Print the grade: A (90-100), B (80-89), C (70-79), D (60-69), F (below 60).",
+      "expOutput": "Input = 90\nOutput = A",
+      "hints": [
+        "MULAI\nBACA skor\nPERIKSA batas dari yang tertinggi ke terendah\nTAMPILKAN grade\nSELESAI",
+        "```python\nscore = int(input(\"Enter score: \"))\nif score >= 90:\n    print(\"A\")\n____ score >= 80:\n    print(\"B\")\nelif score >= 70:\n    print(\"C\")\nelif score >= 60:\n    print(\"D\")\nelse:\n    print(\"F\")\n```",
+        "```python\nscore = int(input(\"Enter score: \"))\nif score >= 90:\n    print(\"A\")\nelif score >= 80:\n    print(\"B\")\nelif score >= 70:\n    print(\"C\")\nelif score >= 60:\n    print(\"D\")\nelse:\n    print(\"F\")\n```"
+      ]
+    }
+  },
+  {
+    "topic": "For Loop",
+    "description": "for mengulang blok kode. range(a, b) menghasilkan bilangan dari a sampai b - 1.",
+    "content": "# For Loop\n\n`for` mengulang blok kode. `range(a, b)` menghasilkan bilangan dari `a` sampai `b - 1`.",
+    "test": {
+      "title": "Count 1 to N",
+      "question": "Ask the user to enter a positive integer N. Print all numbers from 1 to N, each on a new line.",
+      "expOutput": "Input = 5\nOutput:\n1\n2\n3\n4\n5",
+      "hints": [
+        "MULAI\nBACA n\nUNTUK i dari 1 sampai n\n    TAMPILKAN i\nSELESAI",
+        "```python\nn = int(input(\"Enter a number: \"))\nfor i in ____(1, n + 1):\n    print(i)\n```",
+        "```python\nn = int(input(\"Enter a number: \"))\nfor i in range(1, n + 1):\n    print(i)\n```"
+      ]
+    }
+  },
+  {
+    "topic": "String Manipulation",
+    "description": "String dapat dipotong dengan slicing s[awal:akhir:langkah]. Langkah negatif membaca dari belakang.",
+    "content": "# String Manipulation\n\nString dapat dipotong dengan slicing `s[awal:akhir:langkah]`. Langkah negatif membaca dari belakang.",
+    "test": {
+      "title": "Reverse a String",
+      "question": "Ask the user to enter a word or sentence. Print it in reverse order.",
+      "expOutput": "Input = Python\nOutput = nohtyP",
+      "hints": [
+        "MULAI\nBACA kata\nTAMPILKAN kata dengan urutan terbalik\nSELESAI",
+        "```python\nword = input(\"Enter a word: \")\nprint(word[::____])\n```",
+        "```python\nword = input(\"Enter a word: \")\nprint(word[::-1])\n```"
+      ]
+    }
+  },
+  {
+    "topic": "List Operations (Data Structure)",
+    "description": "List menyimpan banyak nilai secara berurutan. Fungsi bawaan seperti sum() dan len() dapat mengolah isinya.",
+    "content": "# List Operations (Data Structure)\n\nList menyimpan banyak nilai secara berurutan. Fungsi bawaan seperti `sum()` dan `len()` dapat mengolah isinya.",
+    "test": {
+      "title": "Sum of a List",
+      "question": "Create a list of numbers: [10, 20, 30, 40, 50]. Print the sum of all elements in the list.",
+      "expOutput": "List = [10, 20, 30, 40, 50]\nOutput = 150",
+      "hints": [
+        "MULAI\nnumbers ← [10, 20, 30, 40, 50]\nTAMPILKAN jumlah seluruh elemen\nSELESAI",
+        "```python\nnumbers = [10, 20, 30, 40, 50]\ntotal = ____(numbers)\nprint(total)\n```",
+        "```python\nnumbers = [10, 20, 30, 40, 50]\ntotal = sum(numbers)\nprint(total)\n```"
+      ]
+    }
+  },
+  {
+    "topic": "Functions and Parameters",
+    "description": "Fungsi dibuat dengan def, menerima parameter, dan mengembalikan nilai dengan return.",
+    "content": "# Functions and Parameters\n\nFungsi dibuat dengan `def`, menerima parameter, dan mengembalikan nilai dengan `return`.",
+    "test": {
+      "title": "Function: Add Two Numbers",
+      "question": "Write a function called add(a, b) that returns the sum of two numbers. Call it with the values 12 and 8, then print the result.",
+      "expOutput": "Input = add(12, 8)\nOutput = 20",
+      "hints": [
+        "MULAI\nFUNGSI add(a, b): KEMBALIKAN a + b\nhasil ← add(12, 8)\nTAMPILKAN hasil\nSELESAI",
+        "```python\ndef add(a, b):\n    ____ a + b\n\n\nresult = add(12, 8)\nprint(result)\n```",
+        "```python\ndef add(a, b):\n    return a + b\n\n\nresult = add(12, 8)\nprint(result)\n```"
+      ]
+    }
+  },
+  {
+    "topic": "Try Except Handling",
+    "description": "try berisi kode yang mungkin gagal, except menangani error tertentu, misalnya ZeroDivisionError.",
+    "content": "# Try Except Handling\n\n`try` berisi kode yang mungkin gagal, `except` menangani error tertentu, misalnya `ZeroDivisionError`.",
+    "test": {
+      "title": "Exception Handling: Safe Division",
+      "question": "Ask the user to enter two numbers. Divide the first by the second. If the second number is zero, print 'Error: Division by zero'. Otherwise print the result rounded to 2 decimal places.",
+      "expOutput": "Input =\n10\n0\nOutput =\nError: Division by zero",
+      "hints": [
+        "MULAI\nCOBA\n    BACA a, b\n    TAMPILKAN a / b (2 desimal)\nJIKA pembagian dengan nol\n    TAMPILKAN pesan error\nSELESAI",
+        "```python\ntry:\n    a = float(input(\"Enter first number: \"))\n    b = float(input(\"Enter second number: \"))\n    print(round(a / b, 2))\nexcept ____:\n    print(\"Error: Division by zero\")\n```",
+        "```python\ntry:\n    a = float(input(\"Enter first number: \"))\n    b = float(input(\"Enter second number: \"))\n    print(round(a / b, 2))\nexcept ZeroDivisionError:\n    print(\"Error: Division by zero\")\n```"
+      ]
+    }
+  },
+  {
+    "topic": "Object Oriented Programming Basics",
+    "description": "Class adalah cetakan objek. __init__ mengisi atribut melalui self saat objek dibuat.",
+    "content": "# Object Oriented Programming Basics\n\nClass adalah cetakan objek. `__init__` mengisi atribut melalui `self` saat objek dibuat.",
+    "test": {
+      "title": "OOP: Create a Student Class",
+      "question": "Create a class called Student with attributes name and grade. Create one object with the values name='Alice' and grade='A', then print: Alice - A",
+      "expOutput": "Student(name='Alice', grade='A')\nOutput = Alice - A",
+      "hints": [
+        "MULAI\nCLASS Student dengan atribut name, grade\nBUAT objek ('Alice', 'A')\nTAMPILKAN name - grade\nSELESAI",
+        "```python\nclass Student:\n    def __init__(____, name, grade):\n        self.name = name\n        self.grade = grade\n\n\nstudent = Student(\"Alice\", \"A\")\nprint(student.name, \"-\", student.grade)\n```",
+        "```python\nclass Student:\n    def __init__(self, name, grade):\n        self.name = name\n        self.grade = grade\n\n\nstudent = Student(\"Alice\", \"A\")\nprint(student.name, \"-\", student.grade)\n```"
+      ]
+    }
+  },
+  {
+    "topic": "Python Modules",
+    "description": "Modul dimuat dengan import, lalu isinya dipakai dengan format modul.fungsi().",
+    "content": "# Python Modules\n\nModul dimuat dengan `import`, lalu isinya dipakai dengan format `modul.fungsi()`.",
+    "test": {
+      "title": "Import Math Module",
+      "question": "Import the built-in math module. Use it to calculate and print the square root of 81.",
+      "expOutput": "math.sqrt(81)\nOutput = 9.0",
+      "hints": [
+        "MULAI\nIMPOR modul math\nTAMPILKAN akar kuadrat 81\nSELESAI",
+        "```python\nimport math\n\nresult = math.____(81)\nprint(result)\n```",
+        "```python\nimport math\n\nresult = math.sqrt(81)\nprint(result)\n```"
+      ]
+    }
+  },
+  {
+    "topic": "Python Libraries",
+    "description": "Library random menghasilkan nilai acak. randint(a, b) mencakup kedua batas.",
+    "content": "# Python Libraries\n\nLibrary `random` menghasilkan nilai acak. `randint(a, b)` mencakup kedua batas.",
+    "test": {
+      "title": "Random Number Generator",
+      "question": "Import the random library. Generate and print one random integer between 1 and 10.",
+      "expOutput": "random.randint(1, 10)\nOutput = Any integer between 1 and 10",
+      "hints": [
+        "MULAI\nIMPOR random\nangka ← bilangan bulat acak 1 sampai 10\nTAMPILKAN angka\nSELESAI",
+        "```python\nimport random\n\nnumber = random.____(1, 10)\nprint(number)\n```",
+        "```python\nimport random\n\nnumber = random.randint(1, 10)\nprint(number)\n```"
+      ]
+    }
+  }
+]

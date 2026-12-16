@@ -130,37 +130,42 @@ export class OllamaService {
       `<s>[INST] Soal: ${soal}\n` +
       `Output yang diharapkan: ${expectedOutput}\n\n` +
       `Kode siswa:\n\`\`\`python\n${studentCode}\n\`\`\`\n\n` +
-      `Nilai kode siswa ini dan berikan feedback (maksimal 100 kata). [/INST]`;
+      `Nilai kode siswa ini dan berikan feedback (maksimal 100 kata).\n\n`+
+      `Aturan penilaian:\n` +
+      `- Jalankan kode secara mental dan bandingkan dengan output yang diharapkan.\n` +
+      `- Jika output salah atau soal tidak dikerjakan, fungsionalitas, logika, dan konsep maksimal 30.\n` +
+      `- Gaya dan sintaks yang benar tidak boleh menutupi jawaban yang salah.\n` + 
+      `[/INST]`;
 
-    // const { response: raw, duration } = await this.callOllama(prompt);
-    // const parsed = this.parseAssessmentResponse(raw);
-
-    // const result: OllamaAssessmentResult = {
-    //   aiScore: parsed.aiScore,
-    //   overallScore: parsed.overallScore,
-    //   flagOverride: false,
-    //   aiSuggestion: parsed.aiSuggestion,
-    //   aiFinishTime: this.secondsToReadable(duration),
-    //   hintUsage,
-    //   level: this.checkLevel(parsed.overallScore, hintUsage),
-    // };
+    const { response: raw, duration } = await this.callOllama(prompt);
+    const parsed = this.parseAssessmentResponse(raw);
 
     const result: OllamaAssessmentResult = {
-      aiScore: {
-        fungsionalitas: 91,
-        logika: 90,
-        syntax: 90,
-        code_style: 90,
-        dokumentasi: 90,
-        konsep: 95,
-      },
-      overallScore: 95,
-      flagOverride: true,
-      aiSuggestion: 'Niba kamu',
-      aiFinishTime: new Date().toTimeString().slice(0, 8),
+      aiScore: parsed.aiScore,
+      overallScore: parsed.overallScore,
+      flagOverride: false,
+      aiSuggestion: parsed.aiSuggestion,
+      aiFinishTime: this.secondsToTimeValue(duration).toISOString().slice(11, 19),
       hintUsage,
-      level: this.checkLevel(82.5, hintUsage),
+      level: this.checkLevel(parsed.overallScore, hintUsage),
     };
+
+    // const result: OllamaAssessmentResult = {
+    //   aiScore: {
+    //     fungsionalitas: 91,
+    //     logika: 90,
+    //     syntax: 90,
+    //     code_style: 90,
+    //     dokumentasi: 90,
+    //     konsep: 95,
+    //   },
+    //   overallScore: 95,
+    //   flagOverride: true,
+    //   aiSuggestion: 'Niba kamu',
+    //   aiFinishTime: new Date().toTimeString().slice(0, 8),
+    //   hintUsage,
+    //   level: this.checkLevel(82.5, hintUsage),
+    // };
 
     if (testId && userId) {
       await this.progressService.addProgress(userId, testId);

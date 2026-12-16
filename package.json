@@ -23,7 +23,8 @@
     "test:e2e": "jest --config ./test/jest-e2e.json",
     "generate": "node scripts/make-resource.js",
     "seed:smk_10": "tsx prisma/smk_10/seed.ts",
-    "seed:smk_10_v2": "tsx prisma/smk_10_v2/seed.ts"
+    "seed:smk_10_v2": "tsx prisma/smk_10_v2/seed.ts",
+    "seed:mahasiswa_pmm": "tsx prisma/mahasiswa/seed.ts"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
